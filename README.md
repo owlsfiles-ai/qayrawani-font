@@ -1,5 +1,13 @@
 # القيرواني — Qayrawani
 
+<!-- downloads:start -->
+## ⬇️ التحميل | Download
+
+- [⬇️ `qayrawani-font-v0.1.0.zip`](https://github.com/owlsfiles-ai/qayrawani-font/releases/download/v0.1.0/qayrawani-font-v0.1.0.zip)
+- [⬇️ `SHA256SUMS.txt`](https://github.com/owlsfiles-ai/qayrawani-font/releases/download/v0.1.0/SHA256SUMS.txt)
+- [صفحة الإصدارات | Releases](https://github.com/owlsfiles-ai/qayrawani-font/releases)
+<!-- downloads:end -->
+
 خط عربي حر برخصة SIL OFL 1.1، كوفي قيرواني وحده منفصلًا عن الأندلسي، مستوحى من مصاحف المغرب الإسلامي القيروانية (كمصحف الحاضنة، القيروان، نحو 410هـ)، دون نسخ أي خط ملكي أو معاصر.
 
 ![الميم](specimen/meem.png)
